@@ -2,6 +2,7 @@
 using Dsw2026Ej8.Problema2;
 using Dsw2026Ej8.Problema3;
 using Dsw2026Ej8.Problema4;
+using Dsw2026Ej8.Problema5;
 
 namespace Dsw2026Ej8
 {
@@ -33,6 +34,12 @@ namespace Dsw2026Ej8
             var promedioHelper = new PromedioHelper();
             double promedio = promedioHelper.CalcularPromedio(8, null, 10);
             Console.WriteLine($"Promedio: {promedio}");
+
+            var saleHelper = new SaleHelper();
+            Sale retail = new RetailSale(1000m);
+            Sale wholesale = new WholesaleSale(1000m);
+            Console.WriteLine($"Importe final Retail: {saleHelper.ObtenerImporteFinal(retail)}");
+            Console.WriteLine($"Importe final Wholesale: {saleHelper.ObtenerImporteFinal(wholesale)}");
         }
     }
 }
