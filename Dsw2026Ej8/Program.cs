@@ -3,6 +3,7 @@ using Dsw2026Ej8.Problema2;
 using Dsw2026Ej8.Problema3;
 using Dsw2026Ej8.Problema4;
 using Dsw2026Ej8.Problema5;
+using Dsw2026Ej8.Problema6;
 
 namespace Dsw2026Ej8
 {
@@ -40,6 +41,12 @@ namespace Dsw2026Ej8
             Sale wholesale = new WholesaleSale(1000m);
             Console.WriteLine($"Importe final Retail: {saleHelper.ObtenerImporteFinal(retail)}");
             Console.WriteLine($"Importe final Wholesale: {saleHelper.ObtenerImporteFinal(wholesale)}");
+
+            var productoHelper6 = new ProductoHelper();
+            string normalizado = productoHelper6.NormalizarCodigoProducto(" ab 123 x ");
+            Console.WriteLine($"Normalizado: {normalizado}");
+            string normalizadoNull = productoHelper6.NormalizarCodigoProducto(null);
+            Console.WriteLine($"Normalizado (null): {normalizadoNull}");
         }
     }
 }
