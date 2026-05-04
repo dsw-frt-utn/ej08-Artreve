@@ -1,6 +1,7 @@
 ﻿using Dsw2026Ej8.Problema1;
 using Dsw2026Ej8.Problema2;
 using Dsw2026Ej8.Problema3;
+using Dsw2026Ej8.Problema4;
 
 namespace Dsw2026Ej8
 {
@@ -28,6 +29,10 @@ namespace Dsw2026Ej8
             var comparador = new Comparador();
             string resultado = comparador.CompararCopias(valorOriginal, producto);
             Console.WriteLine(resultado);
+
+            var promedioHelper = new PromedioHelper();
+            double promedio = promedioHelper.CalcularPromedio(8, null, 10);
+            Console.WriteLine($"Promedio: {promedio}");
         }
     }
 }
