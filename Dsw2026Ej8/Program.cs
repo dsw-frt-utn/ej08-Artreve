@@ -1,5 +1,6 @@
 ﻿using Dsw2026Ej8.Problema1;
 using Dsw2026Ej8.Problema2;
+using Dsw2026Ej8.Problema3;
 
 namespace Dsw2026Ej8
 {
@@ -21,6 +22,12 @@ namespace Dsw2026Ej8
             decimal unitPrice = 50.5m;
             string resumen = ventaHelper.CrearResumenVenta(productCode, productDescription, quantity, unitPrice);
             Console.WriteLine(resumen);
+
+            var producto = new Producto("Cuaderno");
+            int valorOriginal = 10;
+            var comparador = new Comparador();
+            string resultado = comparador.CompararCopias(valorOriginal, producto);
+            Console.WriteLine(resultado);
         }
     }
 }
